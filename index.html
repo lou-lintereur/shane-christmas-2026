@@ -95,15 +95,32 @@
                 <path d="M10 34 C15 28, 30 26, 95 26 C112 26, 122 30, 125 33 C122 36, 110 37, 95 37 L15 37 Z" fill="#cbd5e1"/>
                 <!-- Tail Fin -->
                 <path d="M18 28 L8 10 L20 10 L32 27 Z" fill="#94a3b8"/>
-                <!-- American / Holiday Tail Stripe -->
-                <rect x="13" y="13" width="8" height="3" fill="#ef4444"/>
-                <rect x="14" y="16" width="8" height="2" fill="#ffffff"/>
-                <rect x="15" y="18" width="8" height="3" fill="#2563eb"/>
+                <!-- American Flag on Tail Fin (stars leading forward per Air Force standard) -->
+                <g transform="translate(13, 12) skewX(24)">
+                    <rect x="0" y="0" width="11" height="7" fill="#ffffff"/>
+                    <rect x="0" y="0" width="11" height="1" fill="#dc2626"/>
+                    <rect x="0" y="2" width="11" height="1" fill="#dc2626"/>
+                    <rect x="0" y="4" width="11" height="1" fill="#dc2626"/>
+                    <rect x="0" y="6" width="11" height="1" fill="#dc2626"/>
+                    <rect x="6" y="0" width="5" height="4" fill="#1d4ed8"/>
+                    <circle cx="7.2" cy="1" r="0.35" fill="#ffffff"/>
+                    <circle cx="8.5" cy="1" r="0.35" fill="#ffffff"/>
+                    <circle cx="9.8" cy="1" r="0.35" fill="#ffffff"/>
+                    <circle cx="7.8" cy="2" r="0.35" fill="#ffffff"/>
+                    <circle cx="9.2" cy="2" r="0.35" fill="#ffffff"/>
+                    <circle cx="7.2" cy="3" r="0.35" fill="#ffffff"/>
+                    <circle cx="8.5" cy="3" r="0.35" fill="#ffffff"/>
+                    <circle cx="9.8" cy="3" r="0.35" fill="#ffffff"/>
+                </g>
+                <!-- OK Tail Code -->
+                <text x="19" y="25" fill="#000000" font-family="Arial, sans-serif" font-weight="900" font-size="5.5" letter-spacing="0.4" transform="skewX(24) translate(-9, 0)">OK</text>
                 <!-- Wings -->
                 <path d="M55 32 L38 42 L58 42 L80 34 Z" fill="#64748b"/>
                 <!-- Rotodome Strut & Iconic E-3 Dish -->
                 <rect x="46" y="18" width="6" height="9" fill="#475569"/>
                 <ellipse cx="49" cy="15" rx="22" ry="5" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+                <!-- US Air Force Fuselage Text -->
+                <text x="72" y="33.2" fill="#0f172a" font-family="Arial, sans-serif" font-weight="900" font-size="4.6" letter-spacing="0.4">US AIR FORCE</text>
                 <!-- Santa Hat on the Radome! -->
                 <path d="M40 12 L49 2 L58 12 Z" fill="#dc2626"/>
                 <circle cx="49" cy="2" r="2.5" fill="#ffffff"/>
@@ -153,7 +170,7 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
 
-                    <!-- Gift 1: Ford Focus RS $500 Forgiveness -->
+                    <!-- Gift 1: Ford Focus ST $500 Forgiveness -->
                     <div id="gift1-container" onclick="revealGift(1)" class="gift-card cursor-pointer rounded-2xl p-6 border-2 border-dashed border-red-400/70 bg-gradient-to-br from-red-950/60 to-slate-800/80 shadow-xl flex flex-col items-center justify-center min-h-[210px]">
                         <div id="gift1-cover" class="flex flex-col items-center">
                             <span class="text-6xl mb-3 animate-bounce">🎁</span>
